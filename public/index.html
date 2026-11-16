@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PAGO FÁCIL — Cobra en 3 segundos con un QR de CoDi</title>
+  <meta name="description" content="PAGO FÁCIL es la caja digital para la tiendita, el puesto o la Ferretería. Tecleas el monto, enseñas el QR de CoDi y tu cliente paga desde la app de su banco. Escuchas 'Pago recibido' al instante.">
+  <meta property="og:title" content="PAGO FÁCIL — Cobra en 3 segundos con un QR de CoDi">
+  <meta property="og:description" content="Tecleas el monto, enseñas el QR, tu cliente paga desde su banco y suena 'Pago recibido'. Sin lectores, sin filas del banco.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23060b16'/%3E%3Ctext x='32' y='45' font-size='32' text-anchor='middle' fill='%2300e5ff' font-family='Arial' font-weight='bold'%3EP%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="container">
+      <a href="#hero" class="logo">PAGO<span>FÁCIL</span></a>
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#beneficios">Beneficios</a></li>
+          <li><a href="#como-funciona">Cómo funciona</a></li>
+          <li><a href="#seguridad">Seguridad</a></li>
+          <li><a href="#equipo">Equipo</a></li>
+        </ul>
+        <a href="#piloto" class="btn-nav">Sé negocio piloto</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section id="hero" class="hero">
+      <div class="orb orb-a" aria-hidden="true"></div>
+      <div class="orb orb-b" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">⚡ Hackatón México 2026 · Demo en vivo con CoDi</span>
+          <h1>Cobra en <span class="neon">3 segundos</span> con un QR de CoDi</h1>
+          <p class="hero-sub">
+            La caja digital para la tiendita, el puesto o la ferretería que todavía solo
+            cobra en efectivo. Tecleas el monto, enseñas el QR y tu cliente paga desde
+            la app de su banco.
+          </p>
+          <div class="hero-cta">
+            <a href="#piloto" class="btn-primary">Quiero cobrar así</a>
+            <a href="#como-funciona" class="btn-ghost">Ver cómo funciona ↓</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-number" data-target="3" data-suffix=" s">0 s</span>
+              <span class="stat-label">en hacer un cobro completo</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="3" data-suffix=" s">0 s</span>
+              <span class="stat-label">en generar tu QR en pantalla</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="100" data-suffix="%">0%</span>
+              <span class="stat-label">del dinero va directo a tu cuenta</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="phone-mock" aria-hidden="true">
+            <div class="phone-screen">
+              <div class="phone-brand">PAGO<span>FÁCIL</span></div>
+              <div class="phone-amount">
+                <span>Monto a cobrar</span>
+                <strong id="phoneAmount">$120.00</strong>
+              </div>
+              <div class="phone-qr">
+                <svg viewBox="0 0 168 168" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="168" height="168" fill="#eaf6ff"/>
+                  <!-- Patrones de posición -->
+                  <g fill="#06101f">
+                    <rect x="0" y="0" width="40" height="40"/><rect x="4" y="4" width="32" height="32" fill="#eaf6ff"/><rect x="12" y="12" width="16" height="16"/>
+                    <rect x="128" y="0" width="40" height="40"/><rect x="132" y="4" width="32" height="32" fill="#eaf6ff"/><rect x="140" y="12" width="16" height="16"/>
+                    <rect x="0" y="128" width="40" height="40"/><rect x="4" y="132" width="32" height="32" fill="#eaf6ff"/><rect x="12" y="140" width="16" height="16"/>
+                  </g>
+                  <!-- Puntos de datos -->
+                  <g fill="#06101f">
+                    <rect x="56" y="0" width="8" height="8"/><rect x="72" y="8" width="8" height="8"/><rect x="88" y="0" width="8" height="8"/><rect x="104" y="8" width="8" height="8"/><rect x="56" y="16" width="8" height="8"/><rect x="84" y="16" width="8" height="8"/><rect x="112" y="24" width="8" height="8"/><rect x="72" y="32" width="8" height="8"/><rect x="96" y="32" width="8" height="8"/><rect x="48" y="40" width="8" height="8"/><rect x="64" y="48" width="8" height="8"/><rect x="88" y="40" width="8" height="8"/><rect x="112" y="56" width="8" height="8"/><rect x="80" y="56" width="8" height="8"/><rect x="48" y="64" width="8" height="8"/><rect x="120" y="48" width="8" height="8"/><rect x="136" y="56" width="8" height="8"/><rect x="56" y="72" width="8" height="8"/><rect x="96" y="72" width="8" height="8"/><rect x="128" y="72" width="8" height="8"/><rect x="40" y="56" width="8" height="8"/><rect x="0" y="56" width="8" height="8"/><rect x="16" y="64" width="8" height="8"/><rect x="32" y="72" width="8" height="8"/><rect x="8" y="88" width="8" height="8"/><rect x="40" y="88" width="8" height="8"/><rect x="64" y="88" width="8" height="8"/><rect x="88" y="88" width="8" height="8"/><rect x="120" y="88" width="8" height="8"/><rect x="152" y="88" width="8" height="8"/><rect x="24" y="96" width="8" height="8"/><rect x="56" y="104" width="8" height="8"/><rect x="80" y="96" width="8" height="8"/><rect x="104" y="104" width="8" height="8"/><rect x="136" y="96" width="8" height="8"/><rect x="48" y="112" width="8" height="8"/><rect x="96" y="120" width="8" height="8"/><rect x="128" y="112" width="8" height="8"/><rect x="72" y="120" width="8" height="8"/><rect x="56" y="128" width="8" height="8"/><rect x="88" y="136" width="8" height="8"/><rect x="120" y="128" width="8" height="8"/><rect x="152" y="120" width="8" height="8"/><rect x="48" y="144" width="8" height="8"/><rect x="80" y="152" width="8" height="8"/><rect x="104" y="144" width="8" height="8"/><rect x="136" y="152" width="8" height="8"/><rect x="152" y="140" width="8" height="8"/><rect x="64" y="160" width="8" height="8"/><rect x="112" y="160" width="8" height="8"/>
+                  </g>
+                </svg>
+              </div>
+              <div class="phone-status" id="phoneStatus">Esperando el pago…</div>
+              <div class="phone-paid" id="phonePaid">🔊 ¡Pago recibido!</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROBLEMA ============ -->
+    <section id="problema" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">El problema</span>
+          <h2>Sigue el <span>efectivo</span> y se pierden ventas</h2>
+          <p class="section-sub">Miles de comercios en México cobran solo en efectivo. Cada día, eso cuesta clientes.</p>
+        </div>
+        <div class="pain-grid">
+          <div class="pain-card reveal">
+            <span class="pain-icon">✕</span>
+            <h3>«¿Tienes tarjeta?»</h3>
+            <p>Sin lector ni QR, el cliente que no trae efectivo se va y compra en otra parte.</p>
+          </div>
+          <div class="pain-card reveal">
+            <span class="pain-icon">✕</span>
+            <h3>Ese día no hay cambio</h3>
+            <p>La venta se cancela por falta de vuelto, aunque el cliente ya tenía el dinero.</p>
+          </div>
+          <div class="pain-card reveal">
+            <span class="pain-icon">✕</span>
+            <h3>«Mañana te paso»</h3>
+            <p>Los fiados y las vueltas al banco dejan el dinero fuera de tu caja durante días.</p>
+          </div>
+          <div class="pain-card reveal">
+            <span class="pain-icon">✕</span>
+            <h3>Terminales caras</h3>
+            <p>Renta, comisión por venta y trámites que una tiendita no debería pagar por cobrar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CÓMO FUNCIONA ============ -->
+    <section id="como-funciona" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Cómo funciona</span>
+          <h2>Del monto al <span>«Pago recibido»</span> en 4 pasos</h2>
+          <p class="section-sub">Todo pasa en una sola pantalla. Si sabes teclear un precio, ya sabes usar PAGO FÁCIL.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step reveal">
+            <span class="step-number">01</span>
+            <h3>Tecleas el monto</h3>
+            <p>Escribe lo que vas a cobrar y el concepto. Nada más que configurar.</p>
+          </div>
+          <div class="step reveal">
+            <span class="step-number">02</span>
+            <h3>Enseñas el QR</h3>
+            <p>Tu código CoDi aparece en pantalla en menos de 3 segundos.</p>
+          </div>
+          <div class="step reveal">
+            <span class="step-number">03</span>
+            <h3>Tu cliente escanea</h3>
+            <p>Paga desde la app de su propio banco. Sin tarjeta, sin efectivo, sin instalar nada.</p>
+          </div>
+          <div class="step reveal">
+            <span class="step-number">04</span>
+            <h3>Suena «Pago recibido»</h3>
+            <p>Escuchas y ves la confirmación al instante. El dinero ya va a tu cuenta.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BENEFICIOS ============ -->
+    <section id="beneficios" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Beneficios</span>
+          <h2>Todo lo que hace <span>por ti</span></h2>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card reveal">
+            <span class="feature-icon">⚡</span>
+            <h3>Cobro en 3 segundos</h3>
+            <p>Del monto al QR en pantalla, más rápido que sacar cambio de la cartera.</p>
+          </div>
+          <div class="feature-card reveal">
+            <span class="feature-icon">🔊</span>
+            <h3>Aviso sonoro e inmediato</h3>
+            <p>Cuando entra el dinero, suena tu caja: «Pago recibido» en sonido y en pantalla.</p>
+          </div>
+          <div class="feature-card reveal">
+            <span class="feature-icon">🏦</span>
+            <h3>Tu cliente paga desde su banco</h3>
+            <p>CoDi es de Banxico: el cliente escanea y confirma desde la app de su propio banco.</p>
+          </div>
+          <div class="feature-card reveal">
+            <span class="feature-icon">🧾</span>
+            <h3>Historial y corte del día</h3>
+            <p>Revisa tus cobros del día y cierra caja con un número claro, sin hojas de cálculo.</p>
+          </div>
+          <div class="feature-card reveal">
+            <span class="feature-icon">📲</span>
+            <h3>Se instala como app</h3>
+            <p>Instálala en el celular desde el navegador (PWA), sin tienda de aplicaciones.</p>
+          </div>
+          <div class="feature-card reveal">
+            <span class="feature-icon">🛡️</span>
+            <h3>El dinero va directo a tu cuenta</h3>
+            <p>No hay bolsas ni intermediarios que retengan tu venta: va a la cuenta del negocio.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SEGURIDAD ============ -->
+    <section id="seguridad" class="section">
+      <div class="container">
+        <div class="security-band reveal">
+          <div class="security-head">
+            <span class="kicker">Seguridad</span>
+            <h2>El dinero <span>nunca pasa</span> por nosotros</h2>
+            <p class="section-sub">PAGO FÁCIL confecciona el cobro; el dinero viaja por CoDi (Banxico) directo a la cuenta. No lo recibimos, no lo retenemos, no lo guardamos.</p>
+          </div>
+          <div class="security-grid">
+            <div class="security-card">
+              <h3>💱 Directo a la cuenta del negocio</h3>
+              <p>El pago viaja por los rieles de CoDi desde el banco de tu cliente hasta tu cuenta. Nosotros solo generamos el QR y avisamos.</p>
+            </div>
+            <div class="security-card">
+              <h3>✍️ Avisos firmados por el servidor</h3>
+              <p>Cada confirmación de «pago recibido» llega firmada criptográficamente por pey y se verifica antes de celebrar. Nadie puede fingir un pago.</p>
+            </div>
+            <div class="security-card">
+              <h3>🔍 Revisión de seguridad externa</h3>
+              <p>El código lo auditan un agente de IA y un profesor universitario ajenos al equipo, sobre el repositorio público.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ROADMAP / PREMIUM ============ -->
+    <section id="premium" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Y viene más</span>
+          <h2>Lo que estamos <span>construyendo</span></h2>
+          <p class="section-sub">La demo ya cobra. Esto es lo siguiente en el camino.</p>
+        </div>
+        <div class="premium-grid">
+          <div class="premium-card reveal">
+            <div class="premium-top"><span class="premium-icon">📱</span><span class="pill">En camino</span></div>
+            <h3>App Android e iOS</h3>
+            <p>La misma caja en apps nativas, con aviso sonoro y vibración al recibir el pago.</p>
+          </div>
+          <div class="premium-card reveal">
+            <div class="premium-top"><span class="premium-icon">💬</span><span class="pill">Premium</span></div>
+            <h3>Cobra por WhatsApp</h3>
+            <p>Manda «cobra 50 tortillas» al bot y te llega el QR directo al chat del cliente.</p>
+          </div>
+          <div class="premium-card reveal">
+            <div class="premium-top"><span class="premium-icon">🤖</span><span class="pill">Premium</span></div>
+            <h3>Chatbot de apoyo</h3>
+            <p>Dudas sobre tus cobros resueltas por un asistente dentro de la misma web.</p>
+          </div>
+          <div class="premium-card reveal">
+            <div class="premium-top"><span class="premium-icon">📶</span><span class="pill">En estudio</span></div>
+            <h3>Pago con NFC</h3>
+            <p>Cobrar sin QR, acercando el celular del cliente al tuyo. En investigación.</p>
+          </div>
+          <div class="premium-card reveal">
+            <div class="premium-top"><span class="premium-icon">🔗</span><span class="pill">Opcional</span></div>
+            <h3>Enlaces de pago</h3>
+            <p>Cobros a distancia: compartes un enlace y el cliente paga sin estar enfrente.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EQUIPO ============ -->
+    <section id="equipo" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">El equipo</span>
+          <h2>Estudiantes, <span>constructores</span></h2>
+          <p class="section-sub">Proyecto presentado en el Hackatón México 2026, desarrollado de punta a punta por tres personas.</p>
+        </div>
+        <div class="team-grid">
+          <div class="team-card reveal">
+            <div class="team-avatar">H</div>
+            <h3>Hugo</h3>
+            <p class="team-role">Producto · Backend · Integraciones</p>
+            <p class="team-bio">API de pey, avisos en tiempo real, despliegue en AWS y el motor que hace posible el cobro en 3 segundos.</p>
+          </div>
+          <div class="team-card reveal">
+            <div class="team-avatar">J</div>
+            <h3>Juan</h3>
+            <p class="team-role">Bases de datos · QA · App iOS</p>
+            <p class="team-bio">Supabase y MongoDB, revisión de todo el código y las pruebas que garantizan cada cobro medido.</p>
+          </div>
+          <div class="team-card reveal">
+            <div class="team-avatar">M</div>
+            <h3>Miguel</h3>
+            <p class="team-role">Frontend · UI/UX · App Android</p>
+            <p class="team-bio">Esta landing, la identidad visual, la experiencia de la web de cobro y la app Android.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA FINAL / PILOTO ============ -->
+    <section id="piloto" class="section section-pilot">
+      <div class="container pilot-grid">
+        <div class="pilot-copy reveal">
+          <span class="kicker">Negocios piloto</span>
+          <h2>Sé de los primeros en <span>cobrar sin efectivo</span></h2>
+          <p class="section-sub-left">
+            Buscamos tienditas, puestos, ferreterías y tortillerías que quieran probar
+            PAGO FÁCIL antes que nadie. Los pilotos reciben acompañamiento directo del
+            equipo y su opinión define lo que construimos después.
+          </p>
+          <ul class="pilot-points">
+            <li>Sin costo por probar</li>
+            <li>Instalación guiada en tu propio celular</li>
+            <li>Soporte directo por WhatsApp con el equipo</li>
+          </ul>
+        </div>
+        <div class="pilot-form-card reveal">
+          <!-- Integración lista para Formspree/Netlify Forms: cambia el action y el método -->
+          <form id="pilotForm" class="contact-form" action="#" method="POST" novalidate>
+            <div class="form-group">
+              <label for="f-nombre">Tu nombre</label>
+              <input id="f-nombre" type="text" name="nombre" placeholder="¿Cómo te llamas?" required>
+            </div>
+            <div class="form-group">
+              <label for="f-negocio">Nombre del negocio</label>
+              <input id="f-negocio" type="text" name="negocio" placeholder="Tienda, puesto o empresa" required>
+            </div>
+            <div class="form-group">
+              <label for="f-tipo">Tipo de negocio</label>
+              <select id="f-tipo" name="tipo" required>
+                <option value="" selected disabled>Elige una opción</option>
+                <option>Tiendita / abarrotes</option>
+                <option>Puesto o comercio de calle</option>
+                <option>Ferretería</option>
+                <option>Tortillería</option>
+                <option>Otro</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="f-contacto">WhatsApp de contacto</label>
+              <input id="f-contacto" type="tel" name="contacto" placeholder="10 dígitos" required>
+            </div>
+            <div class="form-group">
+              <label for="f-mensaje">¿Quieres contarnos algo? <em>(opcional)</em></label>
+              <textarea id="f-mensaje" name="mensaje" rows="3" placeholder="Por ejemplo: cuántos cobros haces al día"></textarea>
+            </div>
+            <button type="submit" class="btn-primary width-full">Quiero ser negocio piloto</button>
+            <p class="form-note">Demo del Hackatón México 2026. Tus datos solo se usan para contactarte.</p>
+          </form>
+          <div id="formOk" class="form-ok" hidden>
+            <span class="form-ok-icon">✓</span>
+            <h3>¡Listo, te anotamos!</h3>
+            <p>El equipo te va a contactar por WhatsApp muy pronto para instalar PAGO FÁCIL en tu negocio.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <span class="logo footer-logo">PAGO<span>FÁCIL</span></span>
+        <p class="footer-tag">Cobra en 3 segundos con un QR de CoDi.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Producto</h4>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#seguridad">Seguridad</a>
+      </div>
+      <div class="footer-col">
+        <h4>Proyecto</h4>
+        <a href="#equipo">Equipo</a>
+        <a href="https://github.com/Altairtm/Hackton-2026" target="_blank" rel="noopener">GitHub del proyecto</a>
+        <a href="#piloto">Sé piloto</a>
+      </div>
+    </div>
+    <div class="container footer-legal">
+      <p>CoDi es un servicio de Banxico. Cobros procesados con la API de pey.</p>
+      <p>&copy; 2026 PAGO FÁCIL · Hackatón México 2026 · Hugo, Juan y Miguel</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
