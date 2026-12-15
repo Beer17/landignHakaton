@@ -35,7 +35,7 @@
           <li><a href="#seguridad">Seguridad</a></li>
           <li><a href="#equipo">Equipo</a></li>
         </ul>
-        <a href="#piloto" class="btn-nav">Sé negocio piloto</a>
+        <a href="#descarga" class="btn-nav">Descargar</a>
       </div>
     </nav>
   </header>
@@ -332,61 +332,24 @@
       </div>
     </section>
 
-    <!-- ============ CTA FINAL / PILOTO ============ -->
-    <section id="piloto" class="section section-pilot">
-      <div class="container pilot-grid">
-        <div class="pilot-copy reveal">
-          <span class="kicker">Negocios piloto</span>
-          <h2>Sé de los primeros en <span>cobrar sin efectivo</span></h2>
-          <p class="section-sub-left">
-            Buscamos tienditas, puestos, ferreterías y tortillerías que quieran probar
-            PAGO FÁCIL antes que nadie. Los pilotos reciben acompañamiento directo del
-            equipo y su opinión define lo que construimos después.
-          </p>
-          <ul class="pilot-points">
-            <li>Sin costo por probar</li>
-            <li>Instalación guiada en tu propio celular</li>
-            <li>Soporte directo por WhatsApp con el equipo</li>
-          </ul>
+    <!-- ============ Descarga / Acceso ============ -->
+    <section id="descarga" class="app-download">
+      <div class="container">
+        <div class="download-head reveal">
+          <span class="kicker">Acceso</span>
+          <h2>Empieza a cobrar con <span>PAGO FÁCIL</span></h2>
+          <p class="section-sub">Elige cómo quieres usar la demo del Hackatón México 2026.</p>
         </div>
-        <div class="pilot-form-card reveal">
-          <!-- Integración lista para Formspree/Netlify Forms: cambia el action y el método -->
-          <form id="pilotForm" class="contact-form" action="#" method="POST" novalidate>
-            <div class="form-group">
-              <label for="f-nombre">Tu nombre</label>
-              <input id="f-nombre" type="text" name="nombre" placeholder="¿Cómo te llamas?" required>
-            </div>
-            <div class="form-group">
-              <label for="f-negocio">Nombre del negocio</label>
-              <input id="f-negocio" type="text" name="negocio" placeholder="Tienda, puesto o empresa" required>
-            </div>
-            <div class="form-group">
-              <label for="f-tipo">Tipo de negocio</label>
-              <select id="f-tipo" name="tipo" required>
-                <option value="" selected disabled>Elige una opción</option>
-                <option>Tiendita / abarrotes</option>
-                <option>Puesto o comercio de calle</option>
-                <option>Ferretería</option>
-                <option>Tortillería</option>
-                <option>Otro</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="f-contacto">WhatsApp de contacto</label>
-              <input id="f-contacto" type="tel" name="contacto" placeholder="10 dígitos" required>
-            </div>
-            <div class="form-group">
-              <label for="f-mensaje">¿Quieres contarnos algo? <em>(opcional)</em></label>
-              <textarea id="f-mensaje" name="mensaje" rows="3" placeholder="Por ejemplo: cuántos cobros haces al día"></textarea>
-            </div>
-            <button type="submit" class="btn-primary width-full">Quiero ser negocio piloto</button>
-            <p class="form-note">Demo del Hackatón México 2026. Tus datos solo se usan para contactarte.</p>
-          </form>
-          <div id="formOk" class="form-ok" hidden>
-            <span class="form-ok-icon">✓</span>
-            <h3>¡Listo, te anotamos!</h3>
-            <p>El equipo te va a contactar por WhatsApp muy pronto para instalar PAGO FÁCIL en tu negocio.</p>
-          </div>
+        <div class="download-buttons reveal">
+          <a href="#" class="btn-download btn-apk">
+            <span>📱</span> Descargar APK
+          </a>
+          <a href="#" class="btn-download btn-web">
+            <span>🌐</span> Abrir Web
+          </a>
+          <a href="https://github.com/Beer17/landignHakaton" target="_blank" rel="noopener" class="btn-download btn-repo">
+            <span>📦</span> Ver Repo
+          </a>
         </div>
       </div>
     </section>
@@ -409,7 +372,7 @@
         <h4>Proyecto</h4>
         <a href="#equipo">Equipo</a>
         <a href="https://github.com/Altairtm/Hackton-2026" target="_blank" rel="noopener">GitHub del proyecto</a>
-        <a href="#piloto">Sé piloto</a>
+        <a href="#descarga">Descargar</a>
       </div>
     </div>
     <div class="container footer-legal">
@@ -417,28 +380,6 @@
       <p>&copy; 2026 PAGO FÁCIL · Hackatón México 2026 · Hugo, Juan, Miguel y Jesús Vázquez</p>
     </div>
   </footer>
-
-  <!-- ============ Descarga / Acceso ============ -->
-  <section class="app-download">
-    <div class="container">
-      <div class="download-head reveal">
-        <span class="kicker">Acceso</span>
-        <h2>Empieza a cobrar con <span>PAGO FÁCIL</span></h2>
-        <p class="section-sub">Elige cómo quieres usar la demo del Hackatón México 2026.</p>
-      </div>
-      <div class="download-buttons reveal">
-        <a href="#" class="btn-download btn-apk">
-          <span>📱</span> Descargar APK
-        </a>
-        <a href="#" class="btn-download btn-web">
-          <span>🌐</span> Abrir Web
-        </a>
-        <a href="https://github.com/Beer17/landignHakaton" target="_blank" rel="noopener" class="btn-download btn-repo">
-          <span>📦</span> Ver Repo
-        </a>
-      </div>
-    </div>
-  </section>
 
   <script src="script.js"></script>
 </body>
