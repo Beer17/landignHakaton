@@ -18,7 +18,13 @@
 
   <header>
     <nav class="container">
-      <a href="#hero" class="logo">PAGO<span>FÁCIL</span></a>
+      <a href="#hero" class="logo">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M16 2c-3.5 0-6.4 2.5-7.2 5.8L8 11c0 3.3 2.4 6 5.3 6.1l1.6-1.5c0.4-0.4 1-0.4 1.4 0l1.6 1.5c2.9-0.1 5.3-2.8 5.3-6.1C22.4 4.5 19.5 2 16 2z" fill="#00e5ff"/>
+          <circle cx="16" cy="14" r="3" fill="#04121f"/>
+        </svg>
+        <span class="logo-text">PAGO<span class="logo-accent">FÁCIL</span></span>
+      </a>
       <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
@@ -279,7 +285,7 @@
         <div class="section-head reveal">
           <span class="kicker">El equipo</span>
           <h2>Estudiantes, <span>constructores</span></h2>
-          <p class="section-sub">Proyecto presentado en el Hackatón México 2026, desarrollado de punta a punta por tres personas.</p>
+          <p class="section-sub">Proyecto presentado en el Hackatón México 2026, desarrollado de punta a punta por cuatro personas.</p>
         </div>
         <div class="team-grid">
           <div class="team-card reveal">
@@ -287,18 +293,40 @@
             <h3>Hugo</h3>
             <p class="team-role">Producto · Backend · Integraciones</p>
             <p class="team-bio">API de pey, avisos en tiempo real, despliegue en AWS y el motor que hace posible el cobro en 3 segundos.</p>
+            <div class="team-actions">
+              <a href="#" class="btn-team btn-ghost">Ver perfil</a>
+              <a href="#" class="btn-team btn-outline">Contactar</a>
+            </div>
           </div>
           <div class="team-card reveal">
             <div class="team-avatar">J</div>
             <h3>Juan</h3>
             <p class="team-role">Bases de datos · QA · App iOS</p>
             <p class="team-bio">Supabase y MongoDB, revisión de todo el código y las pruebas que garantizan cada cobro medido.</p>
+            <div class="team-actions">
+              <a href="#" class="btn-team btn-ghost">Ver perfil</a>
+              <a href="#" class="btn-team btn-outline">Contactar</a>
+            </div>
           </div>
           <div class="team-card reveal">
             <div class="team-avatar">M</div>
             <h3>Miguel</h3>
             <p class="team-role">Frontend · UI/UX · App Android</p>
             <p class="team-bio">Esta landing, la identidad visual, la experiencia de la web de cobro y la app Android.</p>
+            <div class="team-actions">
+              <a href="#" class="btn-team btn-ghost">Ver perfil</a>
+              <a href="#" class="btn-team btn-outline">Contactar</a>
+            </div>
+          </div>
+          <div class="team-card reveal">
+            <div class="team-avatar">JV</div>
+            <h3>Jesús Vázquez</h3>
+            <p class="team-role">Frontend · Mapa de documentación · UI</p>
+            <p class="team-bio">Encargado del mapa de documentación del frontend, tokens de diseño y componentes de la web de cobro.</p>
+            <div class="team-actions">
+              <a href="#" class="btn-team btn-ghost">Ver perfil</a>
+              <a href="#" class="btn-team btn-outline">Contactar</a>
+            </div>
           </div>
         </div>
       </div>
@@ -386,9 +414,31 @@
     </div>
     <div class="container footer-legal">
       <p>CoDi es un servicio de Banxico. Cobros procesados con la API de pey.</p>
-      <p>&copy; 2026 PAGO FÁCIL · Hackatón México 2026 · Hugo, Juan y Miguel</p>
+      <p>&copy; 2026 PAGO FÁCIL · Hackatón México 2026 · Hugo, Juan, Miguel y Jesús Vázquez</p>
     </div>
   </footer>
+
+  <!-- ============ Descarga / Acceso ============ -->
+  <section class="app-download">
+    <div class="container">
+      <div class="download-head reveal">
+        <span class="kicker">Acceso</span>
+        <h2>Empieza a cobrar con <span>PAGO FÁCIL</span></h2>
+        <p class="section-sub">Elige cómo quieres usar la demo del Hackatón México 2026.</p>
+      </div>
+      <div class="download-buttons reveal">
+        <a href="#" class="btn-download btn-apk">
+          <span>📱</span> Descargar APK
+        </a>
+        <a href="#" class="btn-download btn-web">
+          <span>🌐</span> Abrir Web
+        </a>
+        <a href="https://github.com/Beer17/landignHakaton" target="_blank" rel="noopener" class="btn-download btn-repo">
+          <span>📦</span> Ver Repo
+        </a>
+      </div>
+    </div>
+  </section>
 
   <script src="script.js"></script>
 </body>

@@ -17,6 +17,8 @@
   --line-strong: rgba(0, 229, 255, 0.45);
   --danger: #ff7a8a;
   --transition-speed: 0.3s;
+  --brand-mark: #00e5ff;          /* Marca gráfica principal (neón CoDi) */
+  --brand-dark: #04121f;          /* Fondo de marca */
   --font-head: 'Space Grotesk', 'Segoe UI', Tahoma, sans-serif;
   --font-body: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
@@ -131,6 +133,9 @@ nav {
 }
 
 .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   font-family: var(--font-head);
   font-size: 1.35rem;
   font-weight: 700;
@@ -140,7 +145,19 @@ nav {
   white-space: nowrap;
 }
 
-.logo span {
+.logo-mark {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+}
+
+.logo-text {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+}
+
+.logo-text span.logo-accent {
   color: var(--neon);
   text-shadow: 0 0 18px rgba(0, 229, 255, 0.65);
 }
@@ -709,8 +726,9 @@ nav {
 /* ============ Equipo ============ */
 .team-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 24px;
+  justify-items: center;
 }
 
 .team-card {
@@ -762,6 +780,56 @@ nav {
 .team-bio {
   color: var(--muted);
   font-size: 0.92rem;
+}
+
+.team-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.btn-team {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: var(--font-body);
+  white-space: nowrap;
+}
+
+.btn-team.btn-ghost {
+  background: transparent;
+  border: 1px solid var(--line-strong);
+  color: var(--neon-soft);
+}
+
+.btn-team.btn-ghost:hover {
+  background: rgba(0, 229, 255, 0.08);
+  color: var(--neon);
+  box-shadow: 0 0 16px rgba(0, 229, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+.btn-team.btn-outline {
+  background: transparent;
+  border: 1px solid var(--text);
+  color: var(--text);
+}
+
+.btn-team.btn-outline:hover {
+  background: var(--text);
+  color: #04121f;
+  box-shadow: 0 0 20px rgba(230, 237, 247, 0.3);
+  transform: translateY(-2px);
 }
 
 /* ============ CTA final / Piloto ============ */
@@ -1103,6 +1171,90 @@ footer {
   .btn-nav {
     margin-top: 16px;
     text-align: center;
+  }
+}
+
+/* ============ Descarga / Acceso ============ */
+.app-download {
+  padding: 104px 0;
+  background: var(--bg-1);
+  border-top: 1px solid var(--line);
+}
+
+.download-head {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 44px;
+}
+
+.download-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 32px;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 700;
+  font-family: var(--font-body);
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.btn-apk {
+  background: linear-gradient(135deg, var(--neon), var(--blue));
+  color: #04121f;
+  box-shadow: 0 0 26px rgba(0, 229, 255, 0.35);
+}
+
+.btn-apk:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 44px rgba(0, 229, 255, 0.55);
+}
+
+.btn-web {
+  background: transparent;
+  border: 1px solid var(--line-strong);
+  color: var(--neon-soft);
+}
+
+.btn-web:hover {
+  background: rgba(0, 229, 255, 0.08);
+  color: var(--neon);
+  box-shadow: 0 0 20px rgba(0, 229, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+.btn-repo {
+  background: transparent;
+  border: 1px solid var(--text);
+  color: var(--text);
+}
+
+.btn-repo:hover {
+  background: var(--text);
+  color: #04121f;
+  box-shadow: 0 0 20px rgba(230, 237, 247, 0.3);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 640px) {
+  .download-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn-download {
+    width: 100%;
+    justify-content: center;
   }
 }
 
