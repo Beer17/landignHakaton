@@ -750,17 +750,11 @@ nav {
   width: 72px;
   height: 72px;
   margin: 0 auto 18px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-head);
-  font-size: 1.8rem;
-  font-weight: 700;
-  color: var(--neon);
   border-radius: 50%;
   border: 1px solid var(--line-strong);
   background: radial-gradient(circle at 30% 25%, rgba(0, 229, 255, 0.2), rgba(59, 130, 246, 0.1));
   box-shadow: 0 0 26px rgba(0, 229, 255, 0.25);
+  object-fit: cover;
 }
 
 .team-card h3 {
